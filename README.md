@@ -12,8 +12,9 @@ I’m a passionate **Full-Stack Developer** with expertise in **MERN Stack** and
 - ⚡ **Fun Fact:** I love blending creativity with code to build **engaging web experiences!**  
 
 ### 🛠 Tech Stack:
-- **Frontend:** React.js ⚛️, Next.js 🚀, Tailwind CSS 🎨, Bootstrap 📱  
-- **Backend:** Node.js 🌐, Express.js 🚀, MongoDB 🗄️  
+- **Frontend:** React.js ⚛️, Next.js 🚀, Tailwind CSS 🎨, Bootstrap 📱  Three.js
+- **Backend:** Node.js 🌐, Express.js 🚀, MongoDB 🗄️
+- **Languages:** C, C++, Python, JS, Java 
 - **Tools & Platforms:** Git 🐙, Netlify 🌍, Vercel ⚡, Firebase 🔥  
 - **Other Skills:** Video Editing 🎬, Graphic Design 🖌️, Blogging ✍️
 ### Most of my repositories are private — not because they’re secret, but because even my code deserves some privacy. 😎
